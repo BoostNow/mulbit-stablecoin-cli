@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "license": "CC-BY-4.0",
+  "source": "Mulbit Stablecoin Transfer Fee Benchmark (https://mulbit.org/fees)",
+  "updatedAt": "2026-12-01",
+  "rails": [
+    {
+      "network": "Solana SPL",
+      "supportedCoins": [
+        "USDC",
+        "USDT",
+        "PYUSD",
+        "USDG"
+      ],
+      "typicalFeeUsd": "< /bin/zsh.002",
+      "gasToken": "SOL",
+      "confirmationTime": "~0.4s",
+      "bestFor": "Lowest-cost retail transfers and card top-ups"
+    },
+    {
+      "network": "Base L2",
+      "supportedCoins": [
+        "USDC",
+        "EURC",
+        "FRNT"
+      ],
+      "typicalFeeUsd": "< /bin/zsh.005",
+      "gasToken": "ETH (Base)",
+      "confirmationTime": "~2s",
+      "bestFor": "Zero-fee Coinbase USDC withdrawals and DeFi"
+    },
+    {
+      "network": "Arbitrum One",
+      "supportedCoins": [
+        "USDC",
+        "USDT",
+        "USDS",
+        "FRNT"
+      ],
+      "typicalFeeUsd": "/bin/zsh.01 - /bin/zsh.03",
+      "gasToken": "ETH (Arbitrum)",
+      "confirmationTime": "~0.3s",
+      "bestFor": "Deep Aave/Fluid/Spark DeFi liquidity"
+    },
+    {
+      "network": "Polygon PoS",
+      "supportedCoins": [
+        "USDC",
+        "USDT",
+        "FRNT"
+      ],
+      "typicalFeeUsd": "/bin/zsh.01 - /bin/zsh.05",
+      "gasToken": "POL",
+      "confirmationTime": "~2s",
+      "bestFor": "Low-cost global B2B payouts"
+    },
+    {
+      "network": "Ethereum ERC-20",
+      "supportedCoins": [
+        "USDC",
+        "USDT",
+        "PYUSD",
+        "RLUSD",
+        "USDG",
+        "USD1",
+        "USDe",
+        "USDf",
+        "FRNT"
+      ],
+      "typicalFeeUsd": "/bin/zsh.50 - .50",
+      "gasToken": "ETH",
+      "confirmationTime": "~12s",
+      "bestFor": "Institutional settlement and primary mint/redemption"
+    },
+    {
+      "network": "Tron TRC-20 (no Energy)",
+      "supportedCoins": [
+        "USDT"
+      ],
+      "typicalFeeUsd": ".00 - .00",
+      "gasToken": "TRX",
+      "confirmationTime": "~3s",
+      "bestFor": "Offshore exchange liquidity (use GasFree or Energy rental to avoid TRX burn)"
+    }
+  ]
+}

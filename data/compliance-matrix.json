@@ -1,0 +1,572 @@
+{
+  "schemaVersion": "1.0.0",
+  "license": "CC-BY-4.0",
+  "source": "Mulbit Global Stablecoin Compliance Matrix (https://mulbit.org/compliance)",
+  "updatedAt": "2026-12-01",
+  "keyMilestones": [
+    {
+      "jurisdiction": "us-genius-act",
+      "date": "2027-01-18",
+      "label": "U.S. GENIUS Act 18-month statutory issuer licensing cliff",
+      "referenceUrl": "https://mulbit.org/compliance"
+    },
+    {
+      "jurisdiction": "us-genius-act",
+      "date": "2028-07-18",
+      "label": "U.S. GENIUS Act secondary-market exchange compliance cutoff",
+      "referenceUrl": "https://mulbit.org/compliance"
+    }
+  ],
+  "records": [
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "usdc",
+      "status": "compliant_licensed",
+      "summary": "Aligned with US payment stablecoin reserve standards requiring 1:1 cash and short-term Treasury backing, monthly CPA attestations, and zero direct issuer interest. Exchange rewards remain under CLARITY Act review.",
+      "keyRules": "1:1 cash and short-maturity Treasury bill reserves, monthly public attestations, zero direct issuer interest, and OFAC sanctions freeze capability.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdc-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "usdt",
+      "status": "restricted",
+      "summary": "Offshore USDT holds non-permitted reserve assets including Bitcoin, gold, and secured loans, and lacks a US permitted issuer charter, creating access limits on regulated US venues.",
+      "keyRules": "Volatile and credit reserve assets are ineligible under GENIUS Act backing standards. Foreign issuers require Treasury reciprocity and lawful-order compliance.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdt-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "pyusd",
+      "status": "compliant_licensed",
+      "summary": "Issued by NYDFS-chartered Paxos Trust Company with 1:1 cash, Treasury bill, and overnight Treasury repo reserves, fitting within the state-qualified US payment stablecoin framework.",
+      "keyRules": "Qualified NYDFS trust oversight, segregated customer reserves, monthly public attestations, and zero direct issuer interest.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/pyusd-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "rlusd",
+      "status": "compliant_licensed",
+      "summary": "Issued under a New York limited-purpose trust charter regulated by NYDFS with 1:1 liquid dollar and Treasury backing, meeting core US payment stablecoin reserve criteria.",
+      "keyRules": "NYDFS trust supervision, 1:1 liquid reserve requirement, monthly attestations, and lawful freeze and clawback support.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/rlusd-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "eurc",
+      "status": "pending",
+      "summary": "Euro e-money token issued by Circle SAS in France. US secondary-market eligibility depends on foreign issuer reciprocity determinations for non-dollar payment stablecoins.",
+      "keyRules": "Foreign payment stablecoin issuers require Treasury reciprocity recognition for broad US regulated platform access.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/eurc-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "usde",
+      "status": "non_payment_token",
+      "summary": "Excluded from the GENIUS Act payment stablecoin definition because it relies on crypto collateral and perpetual futures hedging, placing it under CFTC, SEC, and CLARITY Act market-structure rules.",
+      "keyRules": "Synthetically hedged tokens cannot market as permitted payment stablecoins, and sUSDe staking yield is restricted for US retail users.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usde-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "usdy",
+      "status": "restricted",
+      "summary": "Prohibited for US persons. Structured as an offshore Regulation S yield-bearing debt security rather than a permitted US payment stablecoin.",
+      "keyRules": "Regulation S bars offers or transfers to US persons, and payment stablecoins under the GENIUS Act cannot directly pay interest.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdy-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "usdc",
+      "status": "compliant_licensed",
+      "summary": "Authorized across the European Economic Area as an e-money token issued by Circle Internet Financial Europe SAS under an ACPR license in France.",
+      "keyRules": "MiCA Title IV authorization, mandatory European bank safeguarding, published whitepaper, 1:1 par redemption rights, and zero issuer interest.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdc-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "usdt",
+      "status": "restricted",
+      "summary": "Unauthorized under EU MiCA. ESMA guidance prompted regulated European exchanges to delist USDT spot trading pairs for European retail accounts.",
+      "keyRules": "Unlicensed e-money tokens cannot be offered to the public or admitted to spot trading on regulated European platforms.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdt-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "pyusd",
+      "status": "pending",
+      "summary": "Not yet issued as an EEA-licensed e-money token. Paxos has pursued European e-money licensing to support compliant EU issuance.",
+      "keyRules": "Requires European e-money institution or credit institution authorization and a MiCA whitepaper prior to EEA exchange admission.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/pyusd-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "rlusd",
+      "status": "pending",
+      "summary": "Issued through a US NYDFS trust. Formal MiCA e-money whitepaper passporting across regulated European retail exchanges remains pending.",
+      "keyRules": "Public EEA admission requires EU-entity issuance and local European bank safeguarding.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/rlusd-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "eurc",
+      "status": "compliant_licensed",
+      "summary": "MiCA-compliant euro e-money token issued by Circle SAS in France and eligible for spot trading and payments across regulated European venues.",
+      "keyRules": "ACPR e-money license, 100% euro safeguarding at EEA banks, and exemption from non-euro currency transaction caps.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/eurc-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "usde",
+      "status": "restricted",
+      "summary": "Blocked from European public issuance as a stablecoin. German regulator BaFin halted Ethena GmbH local launch over MiCA authorization deficiencies.",
+      "keyRules": "Synthetic dollar tokens trigger MiCA asset-referenced token or financial-instrument obligations and cannot be publicly offered without authorization.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usde-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "usdy",
+      "status": "institutional_only",
+      "summary": "Classified as a tokenized transferable debt security rather than a MiCA e-money token, limiting European access to qualified and professional investors.",
+      "keyRules": "Outside MiCA e-money token scope and governed by MiFID II and EU Prospectus Regulation professional-investor rules.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdy-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "usdc",
+      "status": "pending",
+      "summary": "Supported on FCA-registered UK crypto platforms as an overseas fiat-backed stablecoin while the full UK qualifying stablecoin issuance regime phases in.",
+      "keyRules": "UK financial promotion rules apply to retail marketing. Domestic qualifying stablecoin rules require 1:1 statutory trust safeguarding and zero direct interest.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdc-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "usdt",
+      "status": "pending",
+      "summary": "Tradeable on select UK platforms under transitional overseas rules, while facing closer FCA scrutiny on reserve composition and regulated payment eligibility.",
+      "keyRules": "Overseas stablecoins used for UK retail payments must meet FCA backing standards, which non-cash reserve holdings complicate.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdt-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "pyusd",
+      "status": "pending",
+      "summary": "US-issued NYDFS trust stablecoin whose formal UK payment recognition depends on final FCA overseas-stablecoin gateway standards.",
+      "keyRules": "Subject to UK financial promotions compliance and pending FCA overseas-stablecoin assessment.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/pyusd-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "rlusd",
+      "status": "pending",
+      "summary": "Used for enterprise settlement workflows and not yet authorized as a UK-issued FCA qualifying stablecoin.",
+      "keyRules": "Retail marketing in the United Kingdom requires compliance with FCA-approved financial promotion rules.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/rlusd-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "eurc",
+      "status": "pending",
+      "summary": "EU-licensed e-money token treated as an overseas stablecoin in the United Kingdom under independent FCA and Bank of England oversight.",
+      "keyRules": "EU MiCA passporting does not apply in the United Kingdom. Access follows FCA overseas-token gateway rules.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/eurc-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "usde",
+      "status": "non_payment_token",
+      "summary": "Excluded from the UK fiat-backed qualifying stablecoin regime due to synthetic crypto-derivatives backing and subject to strict FCA retail promotion limits.",
+      "keyRules": "FCA restricts crypto-derivatives marketing to UK retail consumers, and synthetic dollars cannot claim regulated payment stablecoin status.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usde-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "usdy",
+      "status": "institutional_only",
+      "summary": "Treated as a tokenized debt security in the United Kingdom and restricted to certified high-net-worth or institutional investors.",
+      "keyRules": "Governed by UK FSMA securities and financial promotion exemptions rather than payment stablecoin law.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdy-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "usdc",
+      "status": "institutional_only",
+      "summary": "Used by Hong Kong professional investors and institutional OTC desks, while retail offering on SFC-licensed exchanges requires an HKMA issuer license.",
+      "keyRules": "Only HKMA-licensed fiat-referenced stablecoin issuers may distribute to Hong Kong retail investors.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdc-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "usdt",
+      "status": "institutional_only",
+      "summary": "Accessible to Hong Kong professional investors via licensed platforms and institutional OTC desks, but ineligible for retail listing without an HKMA issuer license.",
+      "keyRules": "HKMA licensing restricts retail distribution to locally licensed issuers meeting HK$25M capital and 100% high-quality liquid asset reserve rules.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdt-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "pyusd",
+      "status": "pending",
+      "summary": "No active HKMA fiat-referenced stablecoin license. Retail distribution in Hong Kong requires formal HKMA approval.",
+      "keyRules": "Unlicensed fiat-referenced stablecoins cannot be actively marketed to the Hong Kong retail public.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/pyusd-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "rlusd",
+      "status": "pending",
+      "summary": "Focused on institutional cross-border settlement in Asia and not yet licensed as an HKMA retail stablecoin.",
+      "keyRules": "Permitted only for institutional and professional investor workflows prior to HKMA issuer licensing.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/rlusd-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "eurc",
+      "status": "institutional_only",
+      "summary": "Not licensed by the HKMA for Hong Kong retail distribution and accessible only to professional investors.",
+      "keyRules": "Hong Kong Stablecoins Ordinance requires local licensing before offering any fiat-referenced stablecoin to retail accounts.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/eurc-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "usde",
+      "status": "non_payment_token",
+      "summary": "Synthetic crypto-hedged dollar does not qualify as an HKMA fiat-referenced stablecoin and is excluded from retail exchange listings.",
+      "keyRules": "SFC retail admission standards exclude synthetic and derivatives-hedged dollar tokens.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usde-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "usdy",
+      "status": "institutional_only",
+      "summary": "Offered in Hong Kong exclusively to professional investors under Securities and Futures Ordinance private placement rules.",
+      "keyRules": "Classified as a tokenized debt security and barred from retail distribution without an SFC-authorized prospectus.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdy-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "usdc",
+      "status": "compliant_licensed",
+      "summary": "Circle Singapore holds a MAS Major Payment Institution license for digital payment token services, supporting institutional dollar settlement in Singapore.",
+      "keyRules": "Supervised under the MAS Payment Services Act. The official MAS-regulated SCS label requires local issuance, 100% low-risk reserves, and 5-business-day par redemption.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdc-singapore"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "usdt",
+      "status": "pending",
+      "summary": "Tradeable as a digital payment token on MAS-licensed exchanges, though it does not carry the official MAS-regulated single-currency stablecoin status.",
+      "keyRules": "Foreign-issued stablecoins remain general digital payment tokens unless issued locally under the MAS SCS framework.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdt-singapore"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "pyusd",
+      "status": "compliant_licensed",
+      "summary": "Paxos Digital Singapore holds MAS Major Payment Institution approval to issue US dollar stablecoins locally under the MAS single-currency stablecoin framework.",
+      "keyRules": "MAS MPI license paired with DBS Bank cash custody and aligned with MAS SCS reserve and redemption mandates.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/pyusd-singapore"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "rlusd",
+      "status": "pending",
+      "summary": "Ripple Markets APAC holds a MAS Major Payment Institution license in Singapore, enabling institutional regional payments pending local SCS designation.",
+      "keyRules": "Institutional digital payment token rails operate under the MPI license while the retail SCS label requires dedicated local issuance.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/rlusd-singapore"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "eurc",
+      "status": "pending",
+      "summary": "Permitted as a general digital payment token on licensed venues and not locally issued under the MAS single-currency stablecoin label.",
+      "keyRules": "MAS SCS designation applies to SGD and G10 currencies only when issued by a Singapore-licensed entity.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/eurc-singapore"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "usde",
+      "status": "non_payment_token",
+      "summary": "Excluded from the MAS single-currency stablecoin framework because its peg relies on crypto collateral and derivatives hedging.",
+      "keyRules": "MAS SCS rules require 100% cash and short-term sovereign debt in the pegged currency, excluding synthetic pegs.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usde-singapore"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "usdy",
+      "status": "institutional_only",
+      "summary": "Restricted to accredited and institutional investors in Singapore under Securities and Futures Act capital markets exemptions.",
+      "keyRules": "Yield-bearing Treasury note regulated as a capital markets product rather than a digital payment token or SCS.",
+      "lastVerified": "2026-11-27",
+      "referenceUrl": "https://mulbit.org/compliance/usdy-singapore"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "usdg",
+      "status": "pending",
+      "summary": "Issued primarily via Paxos Digital Singapore and Paxos Issuance Europe; U.S. onshore distribution depends on foreign-issuer reciprocity or domestic U.S. trust issuance under the Jan 2027 GENIUS Act cliff.",
+      "keyRules": "1:1 cash and Treasury backing aligns with reserve standards, while partner revenue-sharing must remain separated from direct issuer-to-holder interest.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdg-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "usdg",
+      "status": "compliant_licensed",
+      "summary": "Authorized for European Economic Area distribution through Paxos Issuance Europe under MiCA Title IV e-money token rules.",
+      "keyRules": "Segregated EEA reserves, par redemption rights, and prohibition on direct issuer interest to retail holders.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdg-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "usdg",
+      "status": "pending",
+      "summary": "Operates as an overseas fiat-backed token traded on UK-accessible platforms while FCA finalizes domestic qualifying stablecoin gateways.",
+      "keyRules": "Subject to UK overseas-issuer admission criteria and FCA financial promotion disclosures.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdg-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "usdg",
+      "status": "pending",
+      "summary": "Available to institutional counterparties while retail offerings on SFC-licensed exchanges await local HKMA issuer licensing.",
+      "keyRules": "Retail distribution under the Hong Kong Stablecoins Ordinance requires a locally incorporated HKMA license.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdg-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "usdg",
+      "status": "compliant_licensed",
+      "summary": "Issued locally by Paxos Digital Singapore Pte. Ltd. under a MAS Major Payment Institution license aligned with the MAS Single-Currency Stablecoin framework.",
+      "keyRules": "100% low-risk liquid reserves custodied with DBS Bank, monthly attestations, and statutory par redemption.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdg-singapore"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "usd1",
+      "status": "pending",
+      "summary": "Custodied through BitGo Trust Company with 1:1 Treasury and cash reserves, but faces heightened lawmaker scrutiny and federal qualification checks ahead of the Jan 18, 2027 GENIUS Act deadline.",
+      "keyRules": "Must maintain qualified federal or state payment-stablecoin issuer status by Jan 2027 without paying direct issuer interest.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usd1-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "usd1",
+      "status": "restricted",
+      "summary": "Lacks an EU Electronic Money Institution license under MiCA Title IV, barring authorized EEA exchanges from listing retail spot pairs.",
+      "keyRules": "Unlicensed non-EEA USD stablecoins are excluded from regulated European CASP retail trading books.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usd1-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "usd1",
+      "status": "pending",
+      "summary": "Not authorized as a UK domestic qualifying stablecoin; access depends on overseas-venue rules and FCA financial promotion controls.",
+      "keyRules": "Overseas fiat tokens require FCA-compliant risk disclosures and exchange admission reviews.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usd1-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "usd1",
+      "status": "restricted",
+      "summary": "Not licensed by the HKMA for retail fiat-referenced stablecoin distribution in Hong Kong.",
+      "keyRules": "Unlicensed foreign USD tokens are restricted to professional investors under the Stablecoins Ordinance.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usd1-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "usd1",
+      "status": "pending",
+      "summary": "Not locally issued in Singapore and therefore excluded from the MAS-regulated Single-Currency Stablecoin label.",
+      "keyRules": "Foreign-issued dollar tokens may trade as general DPTs subject to local exchange listing standards.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usd1-singapore"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "usdf",
+      "status": "non_payment_token",
+      "summary": "Falcon USDf is an overcollateralized synthetic dollar backed by hedged crypto and RWA assets rather than 1:1 fiat payment reserves, placing it outside GENIUS Act payment-token qualification.",
+      "keyRules": "Note: Separate from the bank-led USDF Consortium (FDIC tokenized deposits). Synthetic yield tokens fall under securities/derivatives review rather than payment stablecoin rules.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdf-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "usdf",
+      "status": "non_payment_token",
+      "summary": "Excluded from MiCA Title IV e-money token eligibility due to crypto/derivatives collateral and native yield staking via sUSDf.",
+      "keyRules": "EU e-money tokens require 100% single-currency fiat reserves and prohibit issuer-funded yield.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdf-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "usdf",
+      "status": "non_payment_token",
+      "summary": "Classified outside UK fiat-backed qualifying stablecoin rules because parity relies on overcollateralized crypto and delta-neutral hedging.",
+      "keyRules": "Treated as a non-qualifying cryptoasset subject to strict FCA retail marketing restrictions.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdf-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "usdf",
+      "status": "non_payment_token",
+      "summary": "Ineligible for HKMA fiat-referenced stablecoin retail licensing due to non-cash synthetic collateral.",
+      "keyRules": "HKMA FRS licensing strictly mandates high-quality liquid fiat assets matching the referenced currency.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdf-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "usdf",
+      "status": "non_payment_token",
+      "summary": "Excluded from the MAS SCS framework because reserves rely on crypto/RWA collateral and derivatives hedging rather than 100% USD cash and sovereign bills.",
+      "keyRules": "Synthetic yield tokens cannot carry the MAS-regulated stablecoin designation.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/usdf-singapore"
+    },
+    {
+      "jurisdictionSlug": "us-genius-act",
+      "jurisdictionName": "US GENIUS and CLARITY Acts",
+      "coinSlug": "frnt",
+      "status": "compliant_licensed",
+      "summary": "Authorized directly by Wyoming statute (Wyoming Stable Token Act) with a 102% cash and U.S. Treasury reserve mandate managed alongside Franklin Templeton, paying 0% interest to holders.",
+      "keyRules": "First U.S. state-issued payment stablecoin; statutory 102% over-collateralization exceeds federal 100% minimums, with interest directed to public education.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/frnt-us-genius-act"
+    },
+    {
+      "jurisdictionSlug": "eu-mica",
+      "jurisdictionName": "EU MiCA",
+      "coinSlug": "frnt",
+      "status": "pending",
+      "summary": "Issued by a U.S. state public commission without an EU EMI license; EEA exchange listings require MiCA authorization or equivalence.",
+      "keyRules": "Public-sector U.S. issuance does not automatically confer MiCA Title IV passporting in Europe.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/frnt-eu-mica"
+    },
+    {
+      "jurisdictionSlug": "uk-fca",
+      "jurisdictionName": "UK FCA and BoE",
+      "coinSlug": "frnt",
+      "status": "pending",
+      "summary": "Categorized as an overseas sovereign-backed dollar token awaiting UK overseas-stablecoin admission rules.",
+      "keyRules": "Meets strict high-quality reserve benchmarks but requires UK venue compliance for retail promotion.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/frnt-uk-fca"
+    },
+    {
+      "jurisdictionSlug": "hong-kong",
+      "jurisdictionName": "Hong Kong HKMA",
+      "coinSlug": "frnt",
+      "status": "pending",
+      "summary": "Not locally licensed under the HKMA Stablecoins Ordinance; cross-border institutional use only until mutual recognition frameworks emerge.",
+      "keyRules": "Retail Hong Kong offerings require local HKMA issuer authorization.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/frnt-hong-kong"
+    },
+    {
+      "jurisdictionSlug": "singapore",
+      "jurisdictionName": "Singapore MAS",
+      "coinSlug": "frnt",
+      "status": "pending",
+      "summary": "Foreign U.S. state-issued token outside Singapore’s local MAS SCS issuance scope.",
+      "keyRules": "May be supported as a general digital payment token subject to licensed exchange assessments.",
+      "lastVerified": "2026-12-01",
+      "referenceUrl": "https://mulbit.org/compliance/frnt-singapore"
+    }
+  ]
+}

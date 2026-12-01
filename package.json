@@ -1,0 +1,60 @@
+{
+  "name": "mulbit-stablecoin-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & open JSON dataset for live stablecoin peg tracking, DeFi APY benchmarks, and US GENIUS Act / EU MiCA compliance.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "bin": {
+    "mulbit-stablecoin": "./bin/cli.mjs",
+    "stablecoin-watch": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./data/reserves": "./data/reserves.json",
+    "./data/compliance": "./data/compliance-matrix.json",
+    "./data/fees": "./data/transfer-fees.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "data/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "peg": "node bin/cli.mjs peg",
+    "yield": "node bin/cli.mjs yield",
+    "compliance": "node bin/cli.mjs compliance"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "stablecoin",
+    "usdc",
+    "usdt",
+    "pyusd",
+    "usdg",
+    "usd1",
+    "frnt",
+    "defi",
+    "apy",
+    "depeg",
+    "mica",
+    "genius-act",
+    "cli",
+    "crypto-data",
+    "mulbit"
+  ],
+  "author": "Mulbit Research <hello@mulbit.org> (https://mulbit.org)",
+  "license": "MIT",
+  "homepage": "https://mulbit.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BoostNow/mulbit-stablecoin-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BoostNow/mulbit-stablecoin-cli/issues"
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>mulbit-stablecoin-cli — Open-Source Stablecoin Peg, Yield &amp; Compliance CLI</title>
+  <meta name="description" content="Zero-dependency Node.js CLI and CC-BY-4.0 JSON datasets for live stablecoin peg tracking, DeFi APYs, reserve disclosures, and US GENIUS Act / EU MiCA compliance." />
+  <style>
+    body { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; color: #0f172a; background: #f8fafc; margin: 0; line-height: 1.65; }
+    main { max-width: 780px; margin: 48px auto; padding: 36px; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; }
+    h1 { color: #0f2942; margin: 0 0 12px; font-size: 2rem; letter-spacing: -0.02em; }
+    h2 { color: #0f2942; margin-top: 28px; font-size: 1.2rem; }
+    pre { background: #0f172a; color: #f8fafc; padding: 16px; border-radius: 10px; overflow-x: auto; font-size: 0.9rem; }
+    a { color: #0369a1; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 18px; }
+    .btn { display: inline-block; padding: 9px 16px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: #0f2942; font-size: 0.9rem; }
+    .btn-primary { background: #0f2942; color: #fff; border-color: #0f2942; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>mulbit-stablecoin-cli</h1>
+    <p>Zero-dependency Node.js CLI, ESM library, and CC-BY-4.0 JSON datasets for real-time stablecoin peg monitoring, DeFi supply APYs, reserve disclosures, and five-jurisdiction regulatory tracking (US GENIUS Act, EU MiCA, UK FCA, HKMA, MAS).</p>
+    <div class="links">
+      <a class="btn btn-primary" href="https://mulbit.org/">Open Live Benchmark on Mulbit &rarr;</a>
+      <a class="btn" href="https://mulbit.org/compliance">Compliance Matrix</a>
+      <a class="btn" href="https://mulbit.org/assets">Reserve Directory</a>
+      <a class="btn" href="https://github.com/BoostNow/mulbit-stablecoin-cli">GitHub Repository</a>
+    </div>
+    <h2>Quickstart</h2>
+    <pre><code>git clone https://github.com/BoostNow/mulbit-stablecoin-cli.git
+cd mulbit-stablecoin-cli
+node bin/cli.mjs peg
+node bin/cli.mjs yield usdc
+node bin/cli.mjs compliance usdg --jurisdiction=sg
+node bin/cli.mjs calc --apr=5.5 --amount=10000 --comp=daily</code></pre>
+    <h2>Machine-Readable Datasets</h2>
+    <ul>
+      <li><a href="https://github.com/BoostNow/mulbit-stablecoin-cli/blob/main/data/reserves.json">data/reserves.json</a> — Reserve composition, issuers, freeze controls, and attestations (<a href="https://mulbit.org/assets">live UI</a>).</li>
+      <li><a href="https://github.com/BoostNow/mulbit-stablecoin-cli/blob/main/data/compliance-matrix.json">data/compliance-matrix.json</a> — Five-jurisdiction regulatory matrix (<a href="https://mulbit.org/compliance">live UI</a>).</li>
+      <li><a href="https://github.com/BoostNow/mulbit-stablecoin-cli/blob/main/data/transfer-fees.json">data/transfer-fees.json</a> — Six-network stablecoin transfer fee benchmark (<a href="https://mulbit.org/fees">live UI</a>).</li>
+    </ul>
+  </main>
+</body>
+</html>

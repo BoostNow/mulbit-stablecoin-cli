@@ -1,0 +1,298 @@
+{
+  "schemaVersion": "1.0.0",
+  "license": "CC-BY-4.0",
+  "source": "Mulbit Stablecoin Atlas (https://mulbit.org/assets)",
+  "updatedAt": "2026-12-01",
+  "assets": [
+    {
+      "slug": "usdc",
+      "ticker": "USDC",
+      "name": "USD Coin",
+      "issuer": "Circle Internet Financial and Circle SAS",
+      "assetType": "payment",
+      "blacklistable": true,
+      "riskTier": "Tier 1 regulated payment",
+      "auditUrl": "https://www.circle.com/transparency",
+      "lastVerified": "2026-11-27",
+      "summary": "Regulated 1:1 US dollar payment stablecoin backed by cash and short-term US Treasuries, supported by monthly accounting attestations and active EU MiCA authorization.",
+      "reserveBreakdown": [
+        {
+          "label": "Short-term US Treasuries and overnight repo",
+          "pct": 86,
+          "note": "Held through the Circle Reserve Fund managed by BlackRock under SEC Rule 2a-7 standards."
+        },
+        {
+          "label": "Cash at regulated financial institutions",
+          "pct": 14,
+          "note": "Deposited at regulated banking partners to handle daily mint and redemption flows."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/usdc"
+    },
+    {
+      "slug": "usdt",
+      "ticker": "USDT",
+      "name": "Tether USD",
+      "issuer": "Tether Holdings",
+      "assetType": "payment",
+      "blacklistable": true,
+      "riskTier": "Tier 2 high-liquidity offshore",
+      "auditUrl": "https://tether.to/en/transparency/",
+      "lastVerified": "2026-11-27",
+      "summary": "Largest US dollar stablecoin by global trading volume, backed primarily by US Treasuries alongside gold, Bitcoin, and secured loans. Those non-cash holdings led to European MiCA delistings and US onshore restrictions.",
+      "reserveBreakdown": [
+        {
+          "label": "US Treasury bills, repo and money market funds",
+          "pct": 81,
+          "note": "Primary liquid reserve core custodied largely through Cantor Fitzgerald."
+        },
+        {
+          "label": "Precious metals and Bitcoin",
+          "pct": 9,
+          "note": "Volatile market assets held alongside excess equity buffers."
+        },
+        {
+          "label": "Secured loans and other investments",
+          "pct": 7,
+          "note": "Credit exposure outside cash and sovereign debt that draws regulatory scrutiny."
+        },
+        {
+          "label": "Cash, bank deposits and non-US bills",
+          "pct": 3,
+          "note": "Immediate cash liquidity balances."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/usdt"
+    },
+    {
+      "slug": "pyusd",
+      "ticker": "PYUSD",
+      "name": "PayPal USD",
+      "issuer": "Paxos Trust Company LLC",
+      "assetType": "payment",
+      "blacklistable": true,
+      "riskTier": "Tier 1 regulated payment",
+      "auditUrl": "https://paxos.com/pyusd-transparency/",
+      "lastVerified": "2026-12-01",
+      "summary": "NYDFS-supervised 1:1 US dollar payment stablecoin issued by Paxos Trust Company for PayPal and Venmo across 70 global markets, featuring platform-funded holding rewards and multichain DeFi liquidity.",
+      "reserveBreakdown": [
+        {
+          "label": "US Treasury reverse repurchase agreements",
+          "pct": 88,
+          "note": "Overcollateralized overnight Treasury repo contracts."
+        },
+        {
+          "label": "Short-term US Treasury bills",
+          "pct": 7,
+          "note": "Direct sovereign debt maturing within 90 days."
+        },
+        {
+          "label": "Cash deposits",
+          "pct": 5,
+          "note": "Held in regulated US depository accounts."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/pyusd"
+    },
+    {
+      "slug": "rlusd",
+      "ticker": "RLUSD",
+      "name": "Ripple USD",
+      "issuer": "Standard Custody and Trust Company LLC",
+      "assetType": "payment",
+      "blacklistable": true,
+      "riskTier": "Tier 1 regulated payment",
+      "auditUrl": "https://ripple.com/solutions/stablecoin/",
+      "lastVerified": "2026-11-27",
+      "summary": "Enterprise 1:1 US dollar payment stablecoin issued under a New York limited-purpose trust charter regulated by NYDFS across Ethereum and the XRP Ledger.",
+      "reserveBreakdown": [
+        {
+          "label": "US government Treasury bills",
+          "pct": 78,
+          "note": "Short-maturity sovereign obligations."
+        },
+        {
+          "label": "Cash and bank deposits",
+          "pct": 18,
+          "note": "Liquid US dollar balances held at domestic depository banks."
+        },
+        {
+          "label": "Government money market funds",
+          "pct": 4,
+          "note": "Daily-liquid Treasury money market shares."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/rlusd"
+    },
+    {
+      "slug": "eurc",
+      "ticker": "EURC",
+      "name": "Euro Coin",
+      "issuer": "Circle Internet Financial Europe SAS",
+      "assetType": "payment",
+      "blacklistable": true,
+      "riskTier": "Tier 1 regulated payment",
+      "auditUrl": "https://www.circle.com/transparency",
+      "lastVerified": "2026-11-27",
+      "summary": "MiCA-authorized 1:1 euro e-money token issued in France by Circle SAS, backed 100% by euro deposits held at regulated European financial institutions.",
+      "reserveBreakdown": [
+        {
+          "label": "Euro cash deposits at regulated EEA banks",
+          "pct": 100,
+          "note": "Segregated euro accounts held at supervised European credit institutions."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/eurc"
+    },
+    {
+      "slug": "usde",
+      "ticker": "USDe",
+      "name": "Ethena USDe",
+      "issuer": "Ethena Labs",
+      "assetType": "synthetic",
+      "blacklistable": false,
+      "riskTier": "Tier 3 synthetic market-dependent",
+      "auditUrl": "https://app.ethena.fi/dashboards/transparency",
+      "lastVerified": "2026-11-27",
+      "summary": "Crypto-native synthetic dollar maintaining price parity through delta-neutral short perpetual futures hedges rather than fiat bank reserves. It sits outside payment stablecoin laws.",
+      "reserveBreakdown": [
+        {
+          "label": "Spot crypto collateral hedged with short futures",
+          "pct": 84,
+          "note": "Delta-neutral basis position maintained across centralized derivatives exchanges."
+        },
+        {
+          "label": "Liquid stablecoins (USDC, USDT and USDtb)",
+          "pct": 16,
+          "note": "Liquidity buffer and reserve fund for negative funding periods."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/usde"
+    },
+    {
+      "slug": "usdy",
+      "ticker": "USDY",
+      "name": "Ondo US Dollar Yield",
+      "issuer": "Ondo USDY LLC",
+      "assetType": "yield_rwa",
+      "blacklistable": true,
+      "riskTier": "Tier 2 regulated RWA yield note",
+      "auditUrl": "https://ondo.finance/usdy",
+      "lastVerified": "2026-11-27",
+      "summary": "Tokenized yield-bearing note backed by short-term US Treasuries and offered exclusively to non-US investors under Regulation S. Regulators treat it as a debt security rather than a payment stablecoin.",
+      "reserveBreakdown": [
+        {
+          "label": "Short-term US Treasuries",
+          "pct": 89,
+          "note": "Held inside a bankruptcy-remote SPV with an independent security agent."
+        },
+        {
+          "label": "US bank demand deposits",
+          "pct": 11,
+          "note": "Liquid cash buffer for mint and redemption settlement."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/usdy"
+    },
+    {
+      "slug": "usdg",
+      "ticker": "USDG",
+      "name": "Global Dollar",
+      "issuer": "Paxos Digital Singapore & Paxos Issuance Europe",
+      "assetType": "payment",
+      "blacklistable": true,
+      "riskTier": "Tier 1 regulated payment",
+      "auditUrl": "https://paxos.com/usdg-transparency/",
+      "lastVerified": "2026-12-01",
+      "summary": "MAS-supervised and EU MiCA-authorized 1:1 US dollar payment stablecoin powering the Global Dollar Network, redirecting over 90% of reserve yields back to 150+ distribution partners.",
+      "reserveBreakdown": [
+        {
+          "label": "Short-term US Treasury bills and cash equivalents",
+          "pct": 82,
+          "note": "Liquid sovereign debt managed under MAS and EU MiCA reserve standards."
+        },
+        {
+          "label": "Segregated USD bank deposits",
+          "pct": 18,
+          "note": "Primary banking and custody anchored with DBS Bank and regulated partners."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/usdg"
+    },
+    {
+      "slug": "usd1",
+      "ticker": "USD1",
+      "name": "World Liberty Financial USD",
+      "issuer": "BitGo Trust Company (for World Liberty Financial)",
+      "assetType": "payment",
+      "blacklistable": true,
+      "riskTier": "Tier 2 politically exposed payment",
+      "auditUrl": "https://worldlibertyfinancial.com/",
+      "lastVerified": "2026-12-01",
+      "summary": "1:1 US dollar stablecoin custodied by BitGo for World Liberty Financial ($2.4B–$2.8B supply). Tested on Nov 28, 2026 when a WLFI token crash caused a brief $0.94 secondary-market depeg and DeFi liquidity squeeze.",
+      "reserveBreakdown": [
+        {
+          "label": "Short-term US government Treasury bills",
+          "pct": 80,
+          "note": "Custodied through BitGo Trust Company for 1:1 institutional redemption."
+        },
+        {
+          "label": "US dollar cash deposits and cash equivalents",
+          "pct": 20,
+          "note": "Liquid settlement balances supporting primary mint and redemption flows."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/usd1"
+    },
+    {
+      "slug": "usdf",
+      "ticker": "USDf",
+      "name": "Falcon USD",
+      "issuer": "Falcon Finance (distinct from Aster USDF & USDF Consortium)",
+      "assetType": "synthetic",
+      "blacklistable": false,
+      "riskTier": "Tier 3 synthetic yield-bearing",
+      "auditUrl": "https://falcon.finance/",
+      "lastVerified": "2026-12-01",
+      "summary": "Overcollateralized synthetic dollar by Falcon Finance generating delta-neutral yield via sUSDf. Crucially, three separate dollar assets share the USDF ticker across DeFi and U.S. banking.",
+      "reserveBreakdown": [
+        {
+          "label": "Overcollateralized crypto and RWA collateral hedged delta-neutral",
+          "pct": 82,
+          "note": "Diversified crypto, tokenized equities, and RWA funds paired with hedged market positions."
+        },
+        {
+          "label": "Liquid stablecoin and redemption buffers",
+          "pct": 18,
+          "note": "Operational liquidity supporting minting, staking (sUSDf), and market-making."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/usdf"
+    },
+    {
+      "slug": "frnt",
+      "ticker": "FRNT",
+      "name": "Wyoming Frontier Stable Token",
+      "issuer": "Wyoming Stable Token Commission",
+      "assetType": "payment",
+      "blacklistable": true,
+      "riskTier": "Tier 1 sovereign-backed state payment",
+      "auditUrl": "https://stabletoken.wyo.gov/",
+      "lastVerified": "2026-12-01",
+      "summary": "First fiat-backed stablecoin issued by a U.S. public entity (formerly known as WYST). Mandated by Wyoming statute to hold 102% cash and Treasury reserves managed with Franklin Templeton across Chainlink CCIP.",
+      "reserveBreakdown": [
+        {
+          "label": "Short-term US Treasury bills (Franklin Templeton managed)",
+          "pct": 90,
+          "note": "Held inside statutory state trust accounts maintaining a 102% minimum reserve ratio."
+        },
+        {
+          "label": "US dollar cash and overnight liquidity",
+          "pct": 10,
+          "note": "Immediate redemption buffer custodied through Fiduciary Trust Company International."
+        }
+      ],
+      "referenceUrl": "https://mulbit.org/assets/frnt"
+    }
+  ]
+}
